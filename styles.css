@@ -1,0 +1,110 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    --color-green: hsl(75, 94%, 57%);
+    --color-white: hsl(0,0%,100%);
+    --color-grey-700: hsl(0, 0%, 20%);
+    --clor-grey-800: hsl(0,0%,12%);
+    --color-grey-900: hsl(0,0%,8%);
+    --font-size-p: 14px;
+    --font-weight-light: 400;
+    --font-weight-regular: 600;
+    --font-weight-bold: 700;
+    --font-size-lg: 1.5rem;
+    --font-size-md: 0.875rem;
+    --line-height-base: 150%;
+    --letter-spaceing: 0px;
+    --spacing-500: 2.5rem;
+    --spacing-300: 1.5rem;
+    --spacing-200: 1rem;
+    --spacing-150: 0.75rem;
+    --spacing-100: 0.5rem;
+    --spacing-50: 0.25rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: "Inter", sans-serif;
+    
+    
+}
+
+.profile-card {
+    width: 20.4375rem;
+    height: 36.1875rem;
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-300);
+    padding: var(--spacing-300);
+    border-radius: var(--spacing-150);
+    background-color: var(--clor-grey-800);
+    line-height: var(--line-height-base);
+    letter-spacing: var(--letter-spaceing);
+    color: var(--color-white);
+}
+
+.profile-card-image {
+    width: 5.5rem;
+    height: 5.5rem;
+    border-radius: 50%;
+    align-self: center;
+}
+
+.profile-card-info {
+    align-self: center;
+    text-align: center;
+    width: 17.4375rem;
+    height: 3.8125rem;
+    font-weight: var(--font-weight-bold);
+}
+
+.profile-card-name {
+    margin-bottom: var(--spacing-50);
+    font-size: var(--font-size-lg);
+}
+
+.profile-card-location {
+    font-size: var(--font-size-md);
+    color: var(--color-green);
+}
+
+.profile-card-role {
+    font-size: var(--font-size-md);
+    align-self: center;
+}
+
+.profile-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-100);
+    align-items: stretch;
+    transition: all 0.5s;
+}
+
+.profile-card-content a {
+    text-decoration: none;
+    color: var(--color-white);
+    padding: var(--spacing-150);
+    background-color: var(--color-grey-700);
+    border-radius: var(--spacing-100);
+    text-align: center;
+}
+
+.profile-card-content a:hover {
+    color: var(--color-grey-700);
+    background-color: var(--color-green);
+}
+
+@media screen and (min-width: 1440px) {
+    .profile-card {
+        width: 24rem;
+        height: 38.1875rem;
+        gap: var(--spacing-300);
+        padding: var(--spacing-500);
+    }
+}
+
